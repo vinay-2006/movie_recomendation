@@ -1,0 +1,122 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.9696,
+    "val_rmse": 0.9559,
+    "val_mae": 0.7444
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.7553,
+    "val_rmse": 0.8855,
+    "val_mae": 0.6826
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.6006,
+    "val_rmse": 0.865,
+    "val_mae": 0.6636
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.4789,
+    "val_rmse": 0.8607,
+    "val_mae": 0.6615
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.3886,
+    "val_rmse": 0.8633,
+    "val_mae": 0.6633
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.3284,
+    "val_rmse": 0.8693,
+    "val_mae": 0.6679
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.2892,
+    "val_rmse": 0.8735,
+    "val_mae": 0.6722
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.2621,
+    "val_rmse": 0.8775,
+    "val_mae": 0.6752
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.2425,
+    "val_rmse": 0.8812,
+    "val_mae": 0.6774
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.2278,
+    "val_rmse": 0.8859,
+    "val_mae": 0.6802
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.2169,
+    "val_rmse": 0.8879,
+    "val_mae": 0.6818
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.2081,
+    "val_rmse": 0.8913,
+    "val_mae": 0.6854
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.2013,
+    "val_rmse": 0.8928,
+    "val_mae": 0.6865
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.1955,
+    "val_rmse": 0.8956,
+    "val_mae": 0.6892
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.1916,
+    "val_rmse": 0.8968,
+    "val_mae": 0.6891
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.1876,
+    "val_rmse": 0.8993,
+    "val_mae": 0.6909
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.1843,
+    "val_rmse": 0.9002,
+    "val_mae": 0.6917
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.1813,
+    "val_rmse": 0.9019,
+    "val_mae": 0.694
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.1787,
+    "val_rmse": 0.9021,
+    "val_mae": 0.6933
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.1765,
+    "val_rmse": 0.9038,
+    "val_mae": 0.6943
+  }
+]

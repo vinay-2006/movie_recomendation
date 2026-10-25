@@ -1,0 +1,15 @@
+{
+  "model_version": "1.0.0",
+  "training_timestamp": "2026-10-25T10:23:37.028088Z",
+  "dataset": "ml-latest-small",
+  "dataset_ratings": 100836,
+  "dataset_movies": 9742,
+  "content_features": 5000,
+  "collaborative_latent_dim": 32,
+  "collaborative_best_val_rmse": 0.8607,
+  "test_rmse": 0.8803,
+  "test_mae": 0.6798,
+  "hybrid_precision_at_10": 0.0213,
+  "hybrid_ndcg_at_10": 0.07,
+  "hybrid_catalog_coverage": 0.0794
+}

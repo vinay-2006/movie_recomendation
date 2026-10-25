@@ -1,0 +1,5 @@
+{
+  "num_movies": 9742,
+  "vocab_size": 5000,
+  "vectorizer_type": "TfidfVectorizer"
+}

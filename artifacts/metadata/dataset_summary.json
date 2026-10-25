@@ -1,0 +1,44 @@
+{
+  "dataset_name": "ml-latest-small",
+  "source_url": "https://files.grouplens.org/datasets/movielens/ml-latest-small.zip",
+  "status": "VALIDATED",
+  "raw_path": "data\\raw\\ml-latest-small",
+  "movie_count": 9742,
+  "rating_count": 100836,
+  "tag_count": 3683,
+  "unique_users": 610,
+  "unique_movies_rated": 9724,
+  "rating_min": 0.5,
+  "rating_max": 5.0,
+  "rating_mean": 3.501556983616962,
+  "rating_std": 1.042529239060635,
+  "missing_values": {
+    "movies": {
+      "movieId": 0,
+      "title": 0,
+      "genres": 0
+    },
+    "ratings": {
+      "userId": 0,
+      "movieId": 0,
+      "rating": 0,
+      "timestamp": 0
+    },
+    "tags": {
+      "userId": 0,
+      "movieId": 0,
+      "tag": 0,
+      "timestamp": 0
+    },
+    "links": {
+      "movieId": 0,
+      "imdbId": 0,
+      "tmdbId": 8
+    }
+  },
+  "duplicate_ratings": 0,
+  "unmatched_movie_ids_in_ratings": 0,
+  "timestamp_min": 828124615,
+  "timestamp_max": 1537799250,
+  "genres_count": 20
+}

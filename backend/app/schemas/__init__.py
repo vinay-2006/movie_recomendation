@@ -1,0 +1,31 @@
+from backend.app.schemas.schemas import (
+    HealthOut,
+    ModelStatusOut,
+    MovieOut,
+    MoviePagination,
+    RatingCreate,
+    RatingOut,
+    RecommendationExplanation,
+    RecommendationItem,
+    RecommendationResponse,
+    RecommendFromMoviesRequest,
+    TrainJobResponse,
+    UserOnboardingRequest,
+    UserOut,
+)
+
+__all__ = [
+    "HealthOut",
+    "MovieOut",
+    "MoviePagination",
+    "RatingCreate",
+    "RatingOut",
+    "RecommendationExplanation",
+    "RecommendationItem",
+    "RecommendationResponse",
+    "RecommendFromMoviesRequest",
+    "UserOnboardingRequest",
+    "UserOut",
+    "ModelStatusOut",
+    "TrainJobResponse",
+]

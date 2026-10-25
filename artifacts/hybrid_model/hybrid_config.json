@@ -1,0 +1,8 @@
+{
+  "default_alpha": 0.65,
+  "formula": "S_hybrid = alpha * S_collab + (1 - alpha) * S_content",
+  "score_normalization": {
+    "collab": "(r_hat - 0.5) / 4.5",
+    "content": "max(0.0, cosine_sim)"
+  }
+}

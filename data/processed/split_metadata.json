@@ -1,0 +1,17 @@
+{
+  "strategy": "per_user_temporal_split",
+  "random_seed": 42,
+  "total_interactions": 100836,
+  "train_interactions": 80650,
+  "val_interactions": 10093,
+  "test_interactions": 10093,
+  "train_ratio_actual": 0.7998,
+  "val_ratio_actual": 0.1001,
+  "test_ratio_actual": 0.1001,
+  "train_users": 610,
+  "val_users": 610,
+  "test_users": 610,
+  "train_movies": 8238,
+  "val_movies": 4245,
+  "test_movies": 4536
+}
